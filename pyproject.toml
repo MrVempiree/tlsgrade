@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tlsgrade"
+version = "0.1.0"
+description = "Grade any site's TLS and security headers A-F — live handshake analysis, CSP parsing, cookie flags, exact fixes."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "Lavish Gangwar" }]
+keywords = ["tls", "ssl", "security-headers", "hsts", "csp", "appsec", "scanner", "cybersecurity"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://github.com/MrVempiree/tlsgrade"
+
+[project.scripts]
+tlsgrade = "tlsgrade.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tlsgrade*"]
